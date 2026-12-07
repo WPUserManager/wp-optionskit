@@ -47,16 +47,16 @@
         margin-top: 5px;
     }
     .multiselect__option--highlight {
-        background: #0073aa;
+        background: var(--wp-admin-theme-color, #0073aa);
         color: #fff;
         &:after {
-            background: #0073aa;
+            background: var(--wp-admin-theme-color, #0073aa);
             color: #fff;
         }
     }
     .multiselect__tags-wrap {
         .multiselect__tag {
-            background: #0085ba;
+            background: var(--wp-admin-theme-color, #0085ba);
             border-radius: 3px;
             margin-bottom: 3px;
             padding: 5px 30px 5px 10px;
@@ -72,7 +72,7 @@
 		background: #f7f7f7;
 		&:before,
 		&:after {
-			border-color: #0085ba transparent transparent
+			border-color: var(--wp-admin-theme-color, #0085ba) transparent transparent
 		}
 	}
 	.multiselect__single {
