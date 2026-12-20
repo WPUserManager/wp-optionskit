@@ -236,8 +236,8 @@ body.optionskit-panel-page {
 	a {
 		&.router-link-active {
 			box-shadow: none;
-			border-bottom: 4px solid #0085ba;
-			color: #0085ba;
+			border-bottom: 4px solid var(--wp-admin-theme-color, #0085ba);
+			color: var(--wp-admin-theme-color, #0085ba);
 		}
 	}
 }

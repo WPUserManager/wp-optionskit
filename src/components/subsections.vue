@@ -45,7 +45,7 @@ export default {
 		font-weight: bold;
 		text-decoration: underline;
 		&:focus {
-			color: #0073aa;
+			color: var(--wp-admin-theme-color, #0073aa);
 			box-shadow: none;
 		}
 	}
